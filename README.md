@@ -1,3 +1,12 @@
+# ATTENTION.
+Due to recent changes in Meta Quest policies, this experiment is no longer working.
+
+I'll try to find alternative ways to make it work, but for now, the feature is unavailable.
+
+I apologize for the inconvenience, and thank you for your understanding.
+
+
+
 # MicInjector — Quest Voice Recognition experiment
 
 An experimental modification of [yume-chan/MicInjector](https://github.com/yume-chan/MicInjector) that changes the Android audio-policy capture preset from the original `CAMCORDER` route to `VOICE_RECOGNITION` by default.
